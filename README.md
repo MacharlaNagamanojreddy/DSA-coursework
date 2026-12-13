@@ -1,26 +1,32 @@
-[![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Repo](https://img.shields.io/badge/Repo-DSA--coursework-green?logo=github)](https://github.com/MacharlaNagamanojreddy/DSA-coursework)
+<div align="center">
 
 # DSA Coursework
 
-A comprehensive Data Structures and Algorithms course with Python implementations covering basics to advanced sorting and searching algorithms.
+**Data structures and algorithms in pure Python, from loops and patterns to sorting, searching, linked lists, queues, trees and graphs.**
+
+![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=flat-square&logo=python&logoColor=white)
+![Dependencies](https://img.shields.io/badge/dependencies-none-2ea44f?style=flat-square)
+![Progress](https://img.shields.io/badge/progress-25%20days%20%2B%203%20projects-7aa2f7?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
+
+[Overview](#-course-overview) · [Content](#-content-structure) · [Progress](#-progress-tracker) · [Getting started](#-getting-started)
+
+</div>
 
 ## 📖 Table of Contents
-- [📚 Course Overview](#course-overview)
-- [📅 Content Structure](#content-structure)
-- [📋 Progress Tracker](#progress-tracker)
-- [🚀 Getting Started](#getting-started)
-- [📝 Requirements](#requirements)
-- [🔧 How to Contribute](#how-to-contribute)
-- [📄 License](#license)
-- [👤 Owner](#owner)
+- [📚 Course Overview](#-course-overview)
+- [📅 Content Structure](#-content-structure)
+- [📋 Progress Tracker](#-progress-tracker)
+- [🚀 Getting Started](#-getting-started)
+- [📝 Requirements](#-requirements)
+- [🔧 How to Contribute](#-how-to-contribute)
+- [📄 License](#-license)
 
 ## 📚 Course Overview
 
-This repository contains DSA learning materials organized by **daily topics** from fundamentals (loops, conditionals) to advanced algorithms (sorting, searching). All implementations in pure Python with examples.
+This repository contains DSA learning materials organized by **daily topics** from fundamentals (loops, conditionals) through sorting and searching to linked lists, stacks, queues, trees, heaps and graph algorithms.
 
-**Total: 14 Days + 3 Projects**
+**Total: 25 days + 3 projects.** Every file is plain Python with example input and output, and none needs a package install.
 
 
 
@@ -80,6 +86,42 @@ This repository contains DSA learning materials organized by **daily topics** fr
 - **Binary search** - Iterative O(log n) on sorted array (index or -1)
   - Ex: 90 in [10,20,30,40,50] → -1
 
+### Day 15 - Searching in a Rotated Array
+- **search.py** - Binary search on a rotated sorted array in O(log n)
+  - Ex: target 6 in [4,5,6,7,0,1,2] → index 2
+
+### Day 16 - Singly Linked List
+- **linkedlist.py** - Insert at beginning/end, delete from beginning/end, search and display
+
+### Day 17 - Linked List Cycles
+- **.py** - Linked-list operations plus cycle creation and cycle detection
+
+### Day 18 - Circular Linked List
+- **circular.py** - Insert (beginning, end, position), delete (beginning, end, value) and display
+
+### Day 19 - Stack
+- **.py** - Stack class with push, pop and peek
+
+### Day 20 - Stack Applications
+- **.py** - Balanced-parentheses check and removing outer parentheses
+
+### Day 21 - Queue Reversal
+- **.py** - Reverse a queue using a stack
+
+### Day 22 - Circular Queue
+- **.py** - Fixed-size circular queue
+
+### Day 23 - Deque
+- **.py** - Deque operations (insert, delete, peek) and a palindrome check
+
+### Day 24 - Trees and Heaps
+- **.py** - Binary tree node count, height and level-order traversal; heap-based k-largest and k-smallest
+
+### Day 25 - Graphs and Array Techniques
+- **.py** - BFS (plain and weighted), Dijkstra's shortest path with a heap, and two-pointer / sliding-window array problems
+
+> Days 17 and 19–25 are stored as `.py` inside each day's folder, so they show as hidden files on macOS and Linux. Use `ls -a` to see them.
+
 ### Projects - Real-World Apps
 - **attendancetracker.py** - Dict-based attendance (add/view records)
 - **expenses.py** - Expense tracker (add/view items)
@@ -103,6 +145,17 @@ This repository contains DSA learning materials organized by **daily topics** fr
 | **12**   | **Quick Components**   | **✅** |
 | **13**   | **Merge Sort**         | **✅** |
 | **14**   | **Binary Search**      | **✅** |
+| 15       | Rotated-array search   | ✅     |
+| 16       | Linked list            | ✅     |
+| 17       | List cycles            | ✅     |
+| 18       | Circular linked list   | ✅     |
+| 19       | Stack                  | ✅     |
+| 20       | Stack applications     | ✅     |
+| 21       | Queue reversal         | ✅     |
+| 22       | Circular queue         | ✅     |
+| 23       | Deque                  | ✅     |
+| 24       | Trees and heaps        | ✅     |
+| 25       | Graphs and techniques  | ✅     |
 | Projects | Real-world Apps        | ✅     |
 
 ## 🚀 Getting Started
@@ -110,7 +163,7 @@ This repository contains DSA learning materials organized by **daily topics** fr
 1. **Clone:**
    ```bash
    git clone https://github.com/MacharlaNagamanojreddy/DSA-coursework.git
-   cd "DSA coursework"
+   cd DSA-coursework
    ```
 
 2. **Run examples** (Python 3.8+):
@@ -126,6 +179,10 @@ This repository contains DSA learning materials organized by **daily topics** fr
    python3 "Day13/Merge sort"
    python3 "Day14/Binary search"
    
+   # Linked lists, stacks and queues (15-23)
+   python3 Day16/linkedlist.py
+   python3 Day18/circular.py
+
    # Projects
    python3 projects/attendancetracker.py
    python3 projects/expenses.py
@@ -148,5 +205,5 @@ This repository contains DSA learning materials organized by **daily topics** fr
 
 **👤 Author:** Macharla Nagamanojreddy  
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-black?logo=github)](https://github.com/MacharlaNagamanojreddy)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/manoj-reddy-macharla-8a9888258/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/nagamanoj-reddy-8a9888258/)
 
