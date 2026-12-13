@@ -112,15 +112,17 @@ This repository contains DSA learning materials organized by **daily topics** fr
 - **.py** - Fixed-size circular queue
 
 ### Day 23 - Deque
-- **.py** - Deque operations (insert, delete, peek) and a palindrome check
+- **.py** - Deque operations (insert, delete, peek), a palindrome check and reversing the first k elements of a deque
 
 ### Day 24 - Trees and Heaps
-- **.py** - Binary tree node count, height and level-order traversal; heap-based k-largest and k-smallest
+- **.py** - Binary tree node count, height and level-order traversal; `heapq` max-heap and `heapify` examples, k-largest, k-smallest and heap sort
 
 ### Day 25 - Graphs and Array Techniques
-- **.py** - BFS (plain and weighted), Dijkstra's shortest path with a heap, and two-pointer / sliding-window array problems
+- **.py** - BFS (plain and weighted), Dijkstra's shortest path with a heap, two-pointer and sliding-window problems (two sum, longest unique substring), permutations, coin change, and a binary search for a peak element
 
 > Days 17 and 19–25 are stored as `.py` inside each day's folder, so they show as hidden files on macOS and Linux. Use `ls -a` to see them.
+>
+> Some day files keep earlier exercises inside commented-out blocks (`'''`). Days 23 and 24 are entirely commented out, and in Day 25 only the peak-element search runs as-is. Uncomment a block to run it.
 
 ### Projects - Real-World Apps
 - **attendancetracker.py** - Dict-based attendance (add/view records)
